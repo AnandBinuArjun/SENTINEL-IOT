@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project Specific
+host.key           # The standard host key
+host.key.pub
+logs/
+backend/intel.db   # The local SQLite database
